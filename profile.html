@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile Card</title>
+</head>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #74ABE2, #5563DE);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Form Section */
+.form-section {
+    background: #fff;
+    padding: 35px;
+    border-radius: 15px;
+    width: 360px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.form-section h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: 500;
+    font-size: 14px;
+    color: #444;
+    display: block;
+    margin-bottom: 6px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #5563DE;
+    box-shadow: 0 0 4px rgba(85, 99, 222, 0.3);
+}
+
+button {
+    width: 100%;
+    background: #5563DE;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #3943B7;
+}
+
+
+
+</style>
+
+<body>
+    <div class="container">
+        <div class="form-section">
+            <h2>Enter Profile Details</h2>
+            <form id="profileForm">
+                <label>Upload Profile Photo:</label>
+                <input type="file" id="photo" accept="image/*">
+                <input type="text" id="name" required placeholder="Full Name">
+
+                <input type="email" id="email" required placeholder="Email">
+
+                <textarea id="address" required placeholder="Address"></textarea>
+
+                <input type="text" id="biometrics" placeholder="biometrics" required>
+                <input type="text" id="bankName" required placeholder="Bank Name">
+                <input type="text" id="accountNo" required placeholder="Account Number">
+
+                <label>IFSC Code:</label>
+                <input type="text" id="ifsc" required placeholder="IFSC Code">
+
+                <button type="submit">Generate Profile</button>
+
+            </form>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

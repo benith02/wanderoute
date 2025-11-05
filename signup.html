@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    /* Reset and font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Body background */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #74ABE2, #5563DE);
+    background-image: url(./pexels-gustavo-fring-3885490.jpg);
+    background-size: cover; 
+    background-repeat: no-repeat;
+}
+
+/* Container box */
+.login-container, .signup-container {
+    background: rgba(255, 255, 255, 0.659);
+    padding: 40px 35px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    width: 380px;
+    text-align: center;
+}
+
+/* Heading */
+.login-container h2, .signup-container h2 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Input fields */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #5563DE;
+    box-shadow: 0 0 5px rgba(85, 99, 222, 0.4);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #5563DE;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #3943B7;
+}
+
+/* Bottom text link */
+.login-link, .signup-link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.login-link a, .signup-link a {
+    color: #5563DE;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-link a:hover, .signup-link a:hover {
+    text-decoration: underline;
+}
+
+</style>
+
+<body>
+    <div class="signup-container">
+        <h2>Create Account</h2>
+            <div class="input-group">
+                <label for="username"></label>
+                <input type="text" id="username" name="username" placeholder="Choose a username" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password"></label>
+                <input type="password" id="password" name="password" placeholder="Create a password" required>
+            </div>
+
+            <div class="input-group">
+                <label for="confirm-password"></label>
+                <input type="password" id="confirm-password" name="confirm_password" placeholder="Confirm password" required>
+            </div>
+
+            <button type="submit">Sign Up</button>
+
+            <p class="login-link">Already have an account? <a href="./login.html">Login</a></p>
+        </form>
+    </div>
+</body>
+
+</html>

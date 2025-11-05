@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafePath & Emergency Contact</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #0d324d, #7f5a83);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Parent container to hold both cards side by side */
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px; /* space between the two divs */
+            flex-wrap: wrap; /* stack on small screens */
+        }
+
+        .safepath-container,
+        #contact-container {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 2rem;
+            border-radius: 10px;
+            width: 400px;
+            min-height: 450px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        .safepath-container h2,
+        #contact-container h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 50%;
+            margin-left: 25%;
+            margin-top: 15px;
+            padding: 10px;
+            border: none;
+            background: #4caf50;
+            color: #fff;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+
+        #contact-container p {
+            font-size: 15px;
+            margin: 8px 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 900px) {
+            .main-container {
+                flex-direction: column;
+                gap: 30px;
+            }
+        }
+
+        #one{
+            display: block;
+            margin-top: 25px; 
+            margin-bottom: 10px; 
+            font-size: 15px;
+            font-weight: 600;
+        }
+          textarea{
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            resize: vertical; 
+            min-height: 80px; 
+            outline: none;
+          }
+    </style>
+</head>
+
+<body>
+
+    <div class="main-container">
+        <!-- Left Box -->
+        <div class="safepath-container">
+            <h2>SafePath</h2>
+            <form id="loginForm">
+                <label for="username" id="one">Enter the problem:</label>
+                <textarea>
+                    
+                </textarea>
+                <button type="submit">Submit</button>
+            </form>
+            <p id="message"></p>
+        </div>
+
+        <!-- Right Box -->
+        <div id="contact-container">
+            <h2>Emergency Contacts</h2>
+            <p>🚓 Police — <strong>100</strong></p>
+            <p>🚒 Fire — <strong>101</strong></p>
+            <p>🚑 Ambulance — <strong>102</strong></p>
+            <p>🧭 Tourist Helpline — <strong>1363</strong></p>
+            <p>🚗 Road Accident — <strong>1073</strong></p>
+            <p>🌪️ Disaster Management — <strong>108</strong></p>
+            <p>✈️ Air Accident — <strong>1071</strong></p>
+            <p>👩 Women in Distress — <strong>1091</strong></p>
+        </div>
+    </div>
+
+</body>
+
+</html>

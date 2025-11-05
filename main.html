@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderoute</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<style>
+    body{
+        /* background-color: #5455bf; */
+    }
+    .logo{
+        position: absolute;
+        height:13vh;
+        width: 13vh;    
+    }
+    .nav{
+        height:20%;
+        width:100%;
+        background-color: azure;
+    }
+    
+    li{
+        height: 30px;
+        width: 120px;
+        list-style-type: none;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: larger;
+        background-color: aquamarine;
+        padding: 2px;
+        border-radius: 40px;
+        text-align: center;
+    }
+    .nav-in{
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+        gap:40px;
+        margin:20px 60px;
+    }
+   h1{
+    position: relative;
+    width: 27%;
+   }
+  .front{
+    position: relative;
+    margin-top:5%;
+    height:100vh;
+    width:100%;
+    margin-left: 5%;
+    margin-top: 10%;
+  }
+  .center{
+    font-size: 3rem;
+    width: 100%;
+    color:rgb(24, 165, 252)
+  }
+.texto{
+    width:25%;
+    font-size: large;
+    font-weight: bolder;
+    text-align: center;
+    color:rgb(0, 57, 131)
+}
+.bus{
+   top:12%;
+    width:100%;
+    opacity: 90%;
+}
+.btn{
+    background-color: antiquewhite;
+    
+}
+.btn:hover{
+background-color: rgb(152, 255, 243);
+
+    
+}
+.box{
+    gap:10px;
+}
+.textin{
+    text-align: center;
+    margin-left:35%;
+    height: 50px;;
+    width:30%;
+}
+.title{
+    width:100%;
+    margin-left: 35%;
+    color:black;
+    margin-top:30px;
+}
+.card-v{
+    width:30%;
+    height:50px;
+    margin:10px;
+    background-color: rgb(119, 212, 255);
+    border-radius: 30px;
+    padding: 10px;
+}
+.box{
+    display: grid;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+</style>
+</head>
+<body >
+    <div class="nav">
+        <img class="logo" src="./Gemini_Generated_Image_p6r5u0p6r5u0p6r5.png" alt="img">
+        <ul class="nav-in">
+        <li>Home</li>
+        <li><a href="mytrip.html">My Trip</a></li>
+        <li><a href="./profile.html">Profile</a></li>
+        <li><a href="./contact.html">Contact us</a></li>
+        <li>Logout</li>
+    </ul>
+
+</div>
+<img class="bus position-absolute" src="./conceptual-travel-image-airplane-train-bus-suitcases-around-globe-representing-modern-transportation-tourism-global-396718535.jpg" alt="bus">
+ <div class="d-flex flex-column  front">
+     <h1 class="center">ONE JOURNEY. EVERY </h1>   
+     <h1 class="center"> DESTINATION.</h1>
+     <p class="texto">Experience seamless travel across metro, rail, bus, and water transport with intelligent AI routing, facial recognition ticketing, and unified payments.</p>
+     <div class="d-flex box"><button type="button" class="btn">Start your Journey</button> 
+     <button type="button" class="btn">Base class</button> </div>
+    </div>
+<div><h1 CLASS="title ">All Modes. One Platform.</h1>
+<p class="textin">WandeRoute unifies every transportation method into a single intelligent ecosystem, eliminating barriers and creating seamless journeys.</p></div>
+<div class="box">
+
+    <div class="d-flex">
+        <div class="card-v">
+        <h2>Metro & Monorail</h2>
+        <p>Real-time synchronization and crowd monitoring across urban rail networks</p>
+        </div>
+        <div class="card-v"><h2>Railway Systems</h2>
+            <p>Unified ticketing and seat reservation for intercity and local trains</p></div>
+            
+            <div class="card-v"><h2>Bus Networks</h2>
+                <p>Smart routing with live tracking and optimized schedules</p></div>
+            </div>
+                <div class="d-flex">
+                    <div class="card-v"><h2>Water Metro</h2> <p>Seamless water transport integration with GPS navigation</p></div>
+                    <div class="card-v"><h2>Boats & Ships</h2> <p>Instant scheduling and booking for ferry and cruise services</p></div>
+                    <div class="card-v"><h2>Multi-Modal Routes</h2> <p>AI-optimized combinations of all transport modes for efficiency</p></div>
+                </div>
+        </div>
+        <div class="footer"></div>
+</body>
+</html>
